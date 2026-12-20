@@ -23,7 +23,7 @@ window.PORTFOLIO_PROJECTS = [
     year: '2025',
     role: 'Creative Producer, Editor',
     client: 'Selected Works',
-    thumbnail: 'assets/thumbs/project-01.svg',
+    thumbnail: 'assets/thumbs/showreel_thumbnail.jpg',
     summary: [
       'A curated compilation of recent video production, editing, design, and storytelling work.',
       'Highlights a range of documentary, commercial, and digital creator projects.'
@@ -44,7 +44,7 @@ window.PORTFOLIO_PROJECTS = [
     year: '2024',
     role: 'Director, Producer, Editor',
     client: 'Independent',
-    thumbnail: 'assets/thumbs/project-02.svg',
+    thumbnail: 'assets/thumbs/kingpins_thumbnail.jpg',
     summary: [
       'A short documentary diving into the high-stakes world of competitive pinball.',
       'Features an interview with Escher Lefkoff, the #1 ranked pinball player in the world at the time of filming.'
@@ -65,7 +65,7 @@ window.PORTFOLIO_PROJECTS = [
     year: '2024',
     role: 'Writer, Producer, Editor',
     client: 'Independent',
-    thumbnail: 'assets/thumbs/project-03.svg',
+    thumbnail: 'assets/thumbs/mario_thumbnail.jpg',
     summary: [
       'A short video exploring the history of how Mario helped revive and reshape the video game industry.',
       'Blends archival context, pacing, and visual storytelling to break down a pivotal chapter in gaming history.'
@@ -86,7 +86,7 @@ window.PORTFOLIO_PROJECTS = [
     year: '2024',
     role: 'Writer, Producer, Editor',
     client: 'Independent',
-    thumbnail: 'assets/thumbs/project-04.svg',
+    thumbnail: 'assets/thumbs/walker_thumbnail.jpg',
     summary: [
       'A historical video profile examining the story of William Walker.',
       'Crafted with narrative structure, visual storytelling, and tight editorial rhythm.'
@@ -107,7 +107,7 @@ window.PORTFOLIO_PROJECTS = [
     year: '2023',
     role: 'Editor, Producer',
     client: 'Izzy Sealey',
-    thumbnail: 'assets/thumbs/project-05.svg',
+    thumbnail: 'assets/thumbs/izzysealey_thumbnail1.jpg',
     summary: [
       'Produced and edited for creator Izzy Sealey, breaking down the differences and challenges of learning Japanese, Mandarin, and Korean.',
       'Designed for viewer engagement with clear visual comparisons, motion accents, and crisp pacing.'
@@ -128,7 +128,7 @@ window.PORTFOLIO_PROJECTS = [
     year: '2023',
     role: 'Editor, Producer',
     client: 'Izzy Sealey',
-    thumbnail: 'assets/thumbs/project-06.svg',
+    thumbnail: 'assets/thumbs/izzysealey_thumbnail2.jpg',
     summary: [
       'Produced and edited for creator Izzy Sealey, walking through the Cambridge study system and practical learning habits.',
       'Pairs structured visual storytelling with clean typography and engaging editorial flow.'
