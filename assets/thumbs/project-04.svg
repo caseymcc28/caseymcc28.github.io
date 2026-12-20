@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <rect width="1200" height="800" fill="#F9F8F4"/>
+  <!-- Deep Cobalt Sky Window Frame -->
+  <rect x="90" y="80" width="1020" height="640" fill="#0047AB" stroke="#0D1117" stroke-width="8"/>
+  <!-- Hard Shadow -->
+  <polygon points="1110,104 1134,104 1134,744 114,744 114,720 1110,720" fill="#0D1117"/>
+
+  <!-- Oversized Stylized Emerald Palm Fan -->
+  <g transform="translate(600, 440)" fill="#008B47" stroke="#0D1117" stroke-width="6">
+    <path d="M0 0 Q -260 -120 -360 30 Q -210 -20 0 40 Z"/>
+    <path d="M0 0 Q -230 -250 -290 -160 Q -150 -130 0 25 Z"/>
+    <path d="M0 0 Q -90 -310 0 -295 Q 90 -310 0 20 Z"/>
+    <path d="M0 0 Q 230 -250 290 -160 Q 150 -130 0 25 Z"/>
+    <path d="M0 0 Q 260 -120 360 30 Q 210 -20 0 40 Z"/>
+    <rect x="-24" y="15" width="48" height="265" fill="#0D1117"/>
+  </g>
+
+  <!-- Floating Ribbons & Dots Across the Palm -->
+  <path d="M160 220 Q 420 120 660 245" fill="none" stroke="#FF2A1F" stroke-width="20" stroke-linecap="round"/>
+  <path d="M520 560 Q 760 440 1040 530" fill="none" stroke="#FF9F1C" stroke-width="22" stroke-linecap="round"/>
+  <circle cx="260" cy="540" r="34" fill="#FFD400" stroke="#0D1117" stroke-width="6"/>
+  <circle cx="920" cy="215" r="26" fill="#00B4D8" stroke="#0D1117" stroke-width="6"/>
+  <circle cx="840" cy="360" r="14" fill="#F9F8F4" stroke="#0D1117" stroke-width="4"/>
+  <circle cx="340" cy="340" r="16" fill="#FF2A1F" stroke="#0D1117" stroke-width="4"/>
+</svg>

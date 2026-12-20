@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <rect width="1200" height="800" fill="#003580"/>
+  <!-- Bright Cobalt Horizon Band -->
+  <rect x="0" y="210" width="1200" height="270" fill="#0047AB" stroke="#0D1117" stroke-width="6"/>
+
+  <!-- Retro Coastal Skyline Blocks -->
+  <rect x="90" y="250" width="160" height="230" fill="#F9F8F4" stroke="#0D1117" stroke-width="7"/>
+  <rect x="250" y="185" width="190" height="295" fill="#00B4D8" stroke="#0D1117" stroke-width="7"/>
+  <rect x="440" y="285" width="150" height="195" fill="#FFD400" stroke="#0D1117" stroke-width="7"/>
+  <rect x="740" y="220" width="210" height="260" fill="#F9F8F4" stroke="#0D1117" stroke-width="7"/>
+  <rect x="950" y="295" width="170" height="185" fill="#29D3C2" stroke="#0D1117" stroke-width="7"/>
+
+  <!-- Perspective Pacific Highway -->
+  <rect x="0" y="480" width="1200" height="320" fill="#0D1117"/>
+  <polygon points="520,480 680,480 960,800 240,800" fill="#324364" stroke="#F9F8F4" stroke-width="6"/>
+  <polygon points="588,480 612,480 638,800 562,800" fill="#FFD400"/>
+
+  <!-- Sweeping Neon-Pop Ribbons -->
+  <path d="M80 120 Q 340 40 600 130 T 1120 110" fill="none" stroke="#FF9F1C" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="615" cy="240" r="42" fill="#FF2A1F" stroke="#0D1117" stroke-width="6"/>
+  <polygon points="1030,130 1052,182 1108,188 1064,224 1078,278 1030,248 982,278 996,224 952,188 1008,182" fill="#FFD400" stroke="#0D1117" stroke-width="5"/>
+</svg>

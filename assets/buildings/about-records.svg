@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 360" width="560" height="360" fill="none">
+  <style>
+    path, rect, polygon, circle, line { stroke-linejoin: round; stroke-linecap: round; }
+  </style>
+  <rect x="48.0" y="86.0" width="146.0" height="130.0" fill="#F9F8F4" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+  <rect x="72.0" y="114.0" width="34.0" height="72.0" fill="#0047AB" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+  <rect x="318.0" y="128.0" width="184.0" height="82.0" fill="#003380" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+  <rect x="372.0" y="128.0" width="12.0" height="82.0" fill="#F9F8F4" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+  <rect x="432.0" y="128.0" width="12.0" height="82.0" fill="#F9F8F4" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+  <rect x="490.0" y="128.0" width="12.0" height="82.0" fill="#F9F8F4" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+  <rect x="144.0" y="102.0" width="384.0" height="28.0" fill="#E82E21" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+  <rect x="12.0" y="204.0" width="184.0" height="164.0" fill="#F9F8F4" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+  <rect x="38.0" y="248.0" width="118.0" height="38.0" fill="#0047AB" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+  <line x1="97.0" y1="248.0" x2="97.0" y2="286.0" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+  <rect x="318.0" y="200.0" width="232.0" height="168.0" fill="#F9F8F4" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+  <rect x="344.0" y="244.0" width="46.0" height="124.0" fill="#003380" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+  <rect x="412.0" y="244.0" width="114.0" height="38.0" fill="#0047AB" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+  <line x1="450.0" y1="244.0" x2="450.0" y2="282.0" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+  <line x1="488.0" y1="244.0" x2="488.0" y2="282.0" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+  <rect x="256.0" y="20.0" width="66.0" height="348.0" fill="#00A8E8" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+  <rect x="148.0" y="174.0" width="112.0" height="194.0" fill="#0047AB" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+  <line x1="212.0" y1="202.0" x2="212.0" y2="298.0" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+  <path fill-rule="evenodd" d="M144.0,154.0 L280.0,154.0 L280.0,368.0 L144.0,368.0 Z M260.0,250.0 A48.0,48.0 0 1 0 164.0,250.0 A48.0,48.0 0 1 0 260.0,250.0 Z" fill="#F9C80E" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+</svg>

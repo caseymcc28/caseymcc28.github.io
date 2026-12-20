@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Work — Casey McCollum</title>
+  <meta name="description" content="Selected video, design, and brand identity projects by Casey McCollum." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a href="index.html" class="brand-link">Casey McCollum</a>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="work.html" class="nav-link is-active" aria-current="page">Work</a>
+      <svg class="nav-star star-icon" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 1.5L15.1 8.4L22.5 9.2L16.9 14.1L18.5 21.5L12 17.7L5.5 21.5L7.1 14.1L1.5 9.2L8.9 8.4Z" />
+      </svg>
+      <a href="about.html" class="nav-link">About</a>
+      <svg class="nav-star star-icon" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 1.5L15.1 8.4L22.5 9.2L16.9 14.1L18.5 21.5L12 17.7L5.5 21.5L7.1 14.1L1.5 9.2L8.9 8.4Z" />
+      </svg>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+  </header>
+
+  <main class="work-main">
+    <canvas
+      class="wave-canvas work-wave-canvas"
+      data-wave-canvas
+      data-wave-angle="-28"
+      data-wave-speed="0.065"
+      data-wave-thickness="58"
+      data-wave-density="116"
+      data-wave-palms="false"
+      data-wave-confetti="34"
+      aria-hidden="true"
+    ></canvas>
+
+    <section class="work-stage" aria-label="Portfolio Projects Carousel">
+      <button
+        type="button"
+        id="carousel-prev"
+        class="carousel-arrow"
+        aria-label="Previous project (Left Arrow or A)"
+        title="Previous project (← or A)"
+      >
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M15 18L9 12L15 6" />
+        </svg>
+      </button>
+
+      <div id="carousel-track" class="carousel-track" role="region" aria-live="polite" aria-label="Project showcase">
+        <!-- Populated by js/work.js from js/projects-data.js -->
+      </div>
+
+      <button
+        type="button"
+        id="carousel-next"
+        class="carousel-arrow"
+        aria-label="Next project (Right Arrow or D)"
+        title="Next project (→ or D)"
+      >
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M9 6L15 12L9 18" />
+        </svg>
+      </button>
+    </section>
+
+    <div class="work-hint-bar" aria-live="polite">
+      <span class="work-hint-desktop">
+        <span class="kbd-chip">&larr;</span>
+        <span class="kbd-chip">&rarr;</span>
+        or
+        <span class="kbd-chip">A</span>
+        <span class="kbd-chip">D</span>
+        to browse &middot; Click to open
+      </span>
+      <span class="work-hint-mobile">Swipe or tap arrows</span>
+      <span>&middot;</span>
+      <span id="work-counter">001 / 006</span>
+    </div>
+  </main>
+
+  <!-- In-Page Project Detail Modal / Drawer -->
+  <div id="project-modal-backdrop" class="modal-backdrop" aria-hidden="true">
+    <div
+      id="project-modal"
+      class="project-modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
+    >
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <span id="modal-number" class="modal-number">001 / 006</span>
+          <h2 id="modal-title" class="modal-title">Project Title</h2>
+          <svg class="star-icon modal-header-star" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 1.5L15.1 8.4L22.5 9.2L16.9 14.1L18.5 21.5L12 17.7L5.5 21.5L7.1 14.1L1.5 9.2L8.9 8.4Z" />
+          </svg>
+        </div>
+        <button type="button" id="modal-close" class="modal-close-btn" aria-label="Close project details">
+          Close &times;
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <div id="modal-media" class="modal-media-col">
+          <!-- YouTube, Vimeo, PDF, or JPG/PNG gallery rendered here -->
+        </div>
+        <aside class="modal-info-col">
+          <div id="modal-meta" class="modal-meta-grid"></div>
+          <div id="modal-description" class="modal-description"></div>
+        </aside>
+      </div>
+
+      <div class="modal-footer">
+        <button type="button" id="modal-prev-project" class="modal-nav-btn">&larr; Previous Project</button>
+        <button type="button" id="modal-next-project" class="modal-nav-btn">Next Project &rarr;</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/waves.js"></script>
+  <script src="js/projects-data.js"></script>
+  <script src="js/work.js"></script>
+</body>
+</html>

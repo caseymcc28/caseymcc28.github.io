@@ -1,119 +1,98 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About - Casey McCollum</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://use.typekit.net/gqg6dzw.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <!-- External CSS files -->
-    <link rel="stylesheet" href="css/styles.css">
-    <link rel="stylesheet" href="css/about.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — Casey McCollum</title>
+  <meta name="description" content="About Casey McCollum — Designer & Strategist working across video, design, and brand identity." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
-    <!-- Grid Background -->
-    <div class="grid-background"></div>
-    
-    <!-- Texture Overlay -->
-    <div class="texture-overlay"></div>
-    
-    <!-- Header -->
-    <header id="header">
-        <a href="index.html" class="logo">Casey McCollum</a>
-        <button id="mobileMenuToggle" class="mobile-menu-toggle">
-            <i class="fas fa-bars"></i>
-        </button>
-        <nav>
-            <ul>
-                <li><a href="about.html">About</a></li>
-                <li><a href="portfolio.html">Portfolio</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
-    
-    <main>
-        <!-- About Header -->
-        <section class="about-header">
-            <h1>About Casey</h1>
-        </section>
-        
-        <!-- About Grid -->
-        <section class="about-grid">
-            <div class="about-text">
-                <p>Hi! I’m Casey, a video editor from Colorado.</p>
-                
-                <p>I use Adobe software to craft my videos, and am highly adept in Adobe Premiere, After Effects, Photoshop, Illustrator, and Audition. I use DaVinci Resolve to color my videos. Post-production is my favorite kind of work: to me, the narrative comes alive in post, where the pacing, structure, and rhythm of the story comes alive. That being said, I'm also highly familiar with and competent in the overall production process, including camera operation, audio setup, lighting scenes, etc.</p>
-                
-                <p>My core values in work are curiosity & collaboration. I’m always seeking to learn and grow my skillset, and love working alongside driven and dedicated teammates. When not working, I enjoy traveling, reading, weightlifting, and hiking.</p>
-            </div>
-            
-            <div class="about-image">
-                <img src="images/casey-hiking.jpg" alt="Casey hiking in Patagonia">
-            </div>
-        </section>
-        
-        <!-- Skills Section
-        <section class="skills-section">
-            <h2>Expertise & Interests</h2>
-            
-            <div class="skills-grid">
-                <div class="skill-category">
-                    <h3>Video Production</h3>
-                    <ul>
-                        <li>Post-Production (Editing)</li>
-                        <li>Interview Direction</li>
-                        <li>Audio Engineering</li>
-                        <li>Color Grading</li>
-                        <li>Motion Graphics</li>
-                    </ul>
-                </div>
-                
-                <div class="skill-category">
-                    <h3>Research</h3>
-                    <ul>
-                        <li>Qualitative Analysis</li>
-                        <li>Policy Research</li>
-                        <li>International Development</li>
-                        <li>Comparative Studies</li>
-                        <li>Academic Writing</li>
-                    </ul>
-                </div>
-                
-                <div class="skill-category">
-                    <h3>Interests</h3>
-                    <ul>
-                        <li>History</li>
-                        <li>Biographies</li>
-                        <li>Strategy Games</li>
-                        <li>Backpacking</li>
-                        <li>Marathoning</li>
-                    </ul>
-                </div>
-            </div>
-        </section> -->
-        
-        <!-- Education Section -->
-        <section class="education-section">
-            <h2>Education</h2>
-                <div class="education-card">
-                    <h3>Bachelor of Arts in Media Production</h3>
-                    <div class="institution">University of Colorado Boulder</div>
-                    <div class="year">2021 - 2024</div>
-                    <p>Minors in History, Graphic Design</p>
-                </div>
-            </div>
-        </section>
-    </main>
-    
-    <footer>
-        <p>&copy; 2025 Casey McCollum</p>
-    </footer>
-    
-    <!-- External JavaScript file -->
-    <script src="js/scripts.js"></script>
+  <header class="site-header">
+    <a href="index.html" class="brand-link">Casey McCollum</a>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="work.html" class="nav-link">Work</a>
+      <svg class="nav-star star-icon" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 1.5L15.1 8.4L22.5 9.2L16.9 14.1L18.5 21.5L12 17.7L5.5 21.5L7.1 14.1L1.5 9.2L8.9 8.4Z" />
+      </svg>
+      <a href="about.html" class="nav-link is-active" aria-current="page">About</a>
+      <svg class="nav-star star-icon" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 1.5L15.1 8.4L22.5 9.2L16.9 14.1L18.5 21.5L12 17.7L5.5 21.5L7.1 14.1L1.5 9.2L8.9 8.4Z" />
+      </svg>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+  </header>
+
+  <main class="about-main">
+    <div class="about-wave-col" aria-hidden="true">
+      <canvas
+        class="wave-canvas"
+        data-wave-canvas
+        data-wave-angle="40"
+        data-wave-speed="0.09"
+        data-wave-thickness="58"
+        data-wave-density="116"
+      ></canvas>
+      <svg
+        class="scene-building"
+        viewBox="0 0 560 360"
+        preserveAspectRatio="xMaxYMax meet"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+        aria-hidden="true"
+      >
+        <rect x="48.0" y="86.0" width="146.0" height="130.0" fill="#F9F8F4" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+        <rect x="72.0" y="114.0" width="34.0" height="72.0" fill="#0047AB" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+        <rect x="318.0" y="128.0" width="184.0" height="82.0" fill="#003380" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+        <rect x="372.0" y="128.0" width="12.0" height="82.0" fill="#F9F8F4" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+        <rect x="432.0" y="128.0" width="12.0" height="82.0" fill="#F9F8F4" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+        <rect x="490.0" y="128.0" width="12.0" height="82.0" fill="#F9F8F4" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+        <rect x="144.0" y="102.0" width="384.0" height="28.0" fill="#E82E21" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+        <rect x="12.0" y="204.0" width="184.0" height="164.0" fill="#F9F8F4" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+        <rect x="38.0" y="248.0" width="118.0" height="38.0" fill="#0047AB" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+        <line x1="97.0" y1="248.0" x2="97.0" y2="286.0" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+        <rect x="318.0" y="200.0" width="232.0" height="168.0" fill="#F9F8F4" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+        <rect x="344.0" y="244.0" width="46.0" height="124.0" fill="#003380" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+        <rect x="412.0" y="244.0" width="114.0" height="38.0" fill="#0047AB" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+        <line x1="450.0" y1="244.0" x2="450.0" y2="282.0" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+        <line x1="488.0" y1="244.0" x2="488.0" y2="282.0" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+        <rect x="256.0" y="20.0" width="66.0" height="348.0" fill="#00A8E8" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+        <rect x="148.0" y="174.0" width="112.0" height="194.0" fill="#0047AB" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+        <line x1="212.0" y1="202.0" x2="212.0" y2="298.0" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+        <path fill-rule="evenodd" d="M144.0,154.0 L280.0,154.0 L280.0,368.0 L144.0,368.0 Z M260.0,250.0 A48.0,48.0 0 1 0 164.0,250.0 A48.0,48.0 0 1 0 260.0,250.0 Z" fill="#F9C80E" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+      </svg>
+    </div>
+
+    <section class="about-content-col" aria-labelledby="about-heading">
+      <div class="about-content-inner">
+        <h1 id="about-heading" class="page-heading">
+          About Me
+          <svg class="star-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 1.5L15.1 8.4L22.5 9.2L16.9 14.1L18.5 21.5L12 17.7L5.5 21.5L7.1 14.1L1.5 9.2L8.9 8.4Z" />
+          </svg>
+        </h1>
+
+        <div class="about-body">
+          <p class="about-lead">
+            Hi, I&rsquo;m Casey.
+          </p>
+          <p>
+            Over the past several years, I&rsquo;ve partnered with creators to grow their online presence, worked on in-house production teams, and directed independent projects focused on honing my narrative and visual style.
+          </p>
+          <p>
+            I recieved my B.A. from The University of Colorado Boulder in 2024, with a major in media production and minor in design.
+          </p>
+          <p>
+            P.S. Bonus points if you can guess the visual inspiration for my website! :)
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/waves.js"></script>
 </body>
 </html>

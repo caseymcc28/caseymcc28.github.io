@@ -1,90 +1,153 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Casey McCollum</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://use.typekit.net/gqg6dzw.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <!-- External CSS files -->
-    <link rel="stylesheet" href="css/styles.css">
-    <link rel="stylesheet" href="css/home.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Casey McCollum — Designer &amp; Strategist</title>
+  <meta name="description" content="Casey McCollum — Designer & Strategist specializing in Video, Design, and Brand Identity." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
-    <!-- Grid Background -->
-    <div class="grid-background"></div>
-    
-    <!-- Texture Overlay -->
-    <div class="texture-overlay"></div>
-    
-    <!-- Header -->
-    <header id="header">
-        <a href="index.html" class="logo">Casey McCollum</a>
-        <button id="mobileMenuToggle" class="mobile-menu-toggle">
-            <i class="fas fa-bars"></i>
-        </button>
-        <nav>
-            <ul>
-                <li><a href="about.html">About</a></li>
-                <li><a href="portfolio.html">Portfolio</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
-    
-    <main>
-        <!-- Intro Section -->
-        <section class="intro-section">
-            <!-- Geometric Shapes Container - Now positioned behind the image -->
-            <div class="shapes-container">
-                <div class="triangle1"></div>
-                <div class="triangle2"></div>
-                <div class="circle"></div>
-            </div>
-            
-            <div class="intro-text">
-                <h1>Video editor based in Denver, CO.</h1>
-                <div class="more-about-link">
-                    <a href="about.html">more about Casey<i class="fas fa-arrow-right"></i></a>
-                </div>
-            </div>
-            <div class="intro-image">
-                <img src="images/profile-photo.jpg" alt="Casey McCollum taking photos in a snowy mountain landscape">
-            </div>
-        </section>
-        
-        <!-- Mission Statement -->
-        <section class="mission-statement">
-            <p>I help businesses and individuals strengthen brand identity and communication through video.</p>
-        </section>
-        
-        <!-- Experience Cards -->
-        <section class="experience-section">
-            <div class="experience-card">
-                <h2>B.A. in Media Production, University of Colorado Boulder | Emphasis on Documentary Film</h2>
-                <a href="portfolio.html#video" class="btn">View My Portfolio</a>
-            </div>
-        </section>
-        
-        <!-- Connect Section -->
-        <section class="connect-section">
-            <h2>Connect with Casey</h2>
-            <div class="social-links">
-                <a href="https://www.linkedin.com/in/caseymcc" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-                <a href="https://substack.com/@casey4" aria-label="Substack"><i class="fas fa-newspaper"></i></a>
-                <a href="https://www.goodreads.com/user/show/190253858-casey" aria-label="Goodreads"><i class="fa-brands fa-goodreads-g"></i></a>
-            </div>
-        </section>
-    </main>
-    
-    <footer>
-        <p>&copy; 2025 Casey McCollum</p>
-    </footer>
-    
-    <!-- External JavaScript file -->
-    <script src="js/scripts.js"></script>
+  <header class="site-header">
+    <a href="index.html" class="brand-link" aria-current="page">Casey McCollum</a>
+    <nav class="site-nav" aria-label="Primary navigation">
+      <a href="work.html" class="nav-link">Work</a>
+      <svg class="nav-star star-icon" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 1.5L15.1 8.4L22.5 9.2L16.9 14.1L18.5 21.5L12 17.7L5.5 21.5L7.1 14.1L1.5 9.2L8.9 8.4Z" />
+      </svg>
+      <a href="about.html" class="nav-link">About</a>
+      <svg class="nav-star star-icon" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 1.5L15.1 8.4L22.5 9.2L16.9 14.1L18.5 21.5L12 17.7L5.5 21.5L7.1 14.1L1.5 9.2L8.9 8.4Z" />
+      </svg>
+      <a href="contact.html" class="nav-link">Contact</a>
+    </nav>
+  </header>
+
+  <main class="home-main">
+    <section class="home-top-grid" aria-label="Introduction">
+      <div class="home-hero-panel">
+        <h1 class="home-title">Creative <br />Producer</h1>
+
+        <div class="home-divider" aria-hidden="true">
+          <span class="home-divider-line"></span>
+          <svg class="star-icon" viewBox="0 0 24 24">
+            <path d="M12 1.5L15.1 8.4L22.5 9.2L16.9 14.1L18.5 21.5L12 17.7L5.5 21.5L7.1 14.1L1.5 9.2L8.9 8.4Z" />
+          </svg>
+          <span class="home-divider-line"></span>
+        </div>
+
+        <p class="home-subtitle">
+          Video<span class="home-subtitle-dot">&middot;</span>Design<span class="home-subtitle-dot">&middot;</span>Story<br />
+          Brand Identity
+        </p>
+      </div>
+
+      <div class="home-wave-panel" aria-hidden="true">
+        <canvas
+          class="wave-canvas"
+          data-wave-canvas
+          data-wave-angle="-38"
+          data-wave-speed="0.09"
+          data-wave-thickness="58"
+          data-wave-density="116"
+        ></canvas>
+        <svg
+          class="scene-building"
+          viewBox="0 0 560 410"
+          preserveAspectRatio="xMinYMax meet"
+          fill="none"
+          xmlns="http://www.w3.org/2000/svg"
+          aria-hidden="true"
+        >
+          <rect x="116.0" y="118.0" width="22.0" height="54.0" fill="#F9F8F4" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+          <circle cx="127.0" cy="68.0" r="52.0" fill="#F9C80E" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+          <polygon points="127.0,31.0 132.7,54.1 153.2,41.8 140.9,62.3 164.0,68.0 140.9,73.7 153.2,94.2 132.7,81.9 127.0,105.0 121.3,81.9 100.8,94.2 113.1,73.7 90.0,68.0 113.1,62.3 100.8,41.8 121.3,54.1" fill="#F9C80E" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+          <rect x="288.0" y="92.0" width="108.0" height="70.0" fill="#F9F8F4" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+          <rect x="310.0" y="68.0" width="76.0" height="30.0" fill="#F9F8F4" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+          <rect x="418.0" y="206.0" width="124.0" height="212.0" fill="#F9F8F4" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+          <rect x="448.0" y="232.0" width="64.0" height="48.0" fill="#0047AB" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+          <rect x="418.0" y="294.0" width="134.0" height="14.0" fill="#F9F8F4" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+          <path d="M432.0,418.0 L432.0,358.0 A22.0,22.0 0 0 1 476.0,358.0 L476.0,418.0 Z" fill="#0047AB" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+          <path d="M488.0,418.0 L488.0,358.0 A22.0,22.0 0 0 1 532.0,358.0 L532.0,418.0 Z" fill="#0047AB" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+          <rect x="300.0" y="118.0" width="122.0" height="300.0" fill="#F9F8F4" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+          <rect x="322.0" y="312.0" width="78.0" height="106.0" fill="#0047AB" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+          <line x1="361.0" y1="312.0" x2="361.0" y2="418.0" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+          <rect x="308.0" y="296.0" width="106.0" height="16.0" fill="#F9F8F4" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+          <rect x="326.0" y="78.0" width="18.0" height="218.0" fill="#00A8E8" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+          <rect x="352.0" y="56.0" width="18.0" height="240.0" fill="#00A8E8" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+          <rect x="378.0" y="78.0" width="18.0" height="218.0" fill="#00A8E8" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+          <path d="M68.0,152.0 L300.0,152.0 L300.0,418.0 L26.0,418.0 L26.0,194.0 A42.0,42.0 0 0 1 68.0,152.0 Z" fill="#F9F8F4" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+          <rect x="26.0" y="184.0" width="274.0" height="16.0" fill="#0047AB" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+          <rect x="68.0" y="216.0" width="92.0" height="44.0" fill="#0047AB" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+          <rect x="182.0" y="216.0" width="92.0" height="44.0" fill="#0047AB" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+          <path d="M72.0,418.0 L72.0,378.0 A34.0,34.0 0 0 1 140.0,378.0 L140.0,418.0 Z" fill="#0047AB" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+          <path d="M192.0,418.0 L192.0,378.0 A34.0,34.0 0 0 1 260.0,378.0 L260.0,418.0 Z" fill="#0047AB" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+          <path d="M14.0,272.0 L300.0,272.0 L300.0,285.0 L14.0,285.0 A6.0,6.0 0 0 1 8.0,279.0 L8.0,278.0 A6.0,6.0 0 0 1 14.0,272.0 Z" fill="#E82E21" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+          <path d="M14.0,285.0 L300.0,285.0 L300.0,298.0 L14.0,298.0 A6.0,6.0 0 0 1 8.0,292.0 L8.0,291.0 A6.0,6.0 0 0 1 14.0,285.0 Z" fill="#F9C80E" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+          <path d="M14.0,298.0 L300.0,298.0 L300.0,311.0 L14.0,311.0 A6.0,6.0 0 0 1 8.0,305.0 L8.0,304.0 A6.0,6.0 0 0 1 14.0,298.0 Z" fill="#E82E21" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+          <path d="M17.0,311.0 L300.0,311.0 L300.0,323.0 L17.0,323.0 A5.0,5.0 0 0 1 12.0,318.0 L12.0,316.0 A5.0,5.0 0 0 1 17.0,311.0 Z" fill="#0047AB" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+        </svg>
+      </div>
+    </section>
+
+    <a href="work.html" class="home-portfolio-bar" aria-label="View My Portfolio">
+      <!-- Full-width lower-edge continuous wave matching the site's vector wave pattern -->
+      <canvas class="surfer-wave-canvas" data-surfer-wave aria-hidden="true"></canvas>
+
+      <!-- Solid stylized human surfer silhouette tracking the live wave -->
+      <svg
+        id="surfer-figure"
+        class="surfer-figure"
+        viewBox="0 0 110 74"
+        fill="none"
+        xmlns="http://www.w3.org/2000/svg"
+        aria-hidden="true"
+      >
+        <!-- Solid surfboard -->
+        <path
+          class="surfer-board"
+          d="M4 62 C 32 54, 74 56, 106 65 C 74 73, 30 72, 4 62 Z"
+        />
+        <!-- Stylized human surfer silhouette -->
+        <circle class="surfer-fill" cx="56" cy="13" r="7.5" />
+        <path
+          class="surfer-fill"
+          d="M50 22
+             C 54 21, 60 21, 64 24
+             L 80 19
+             C 83 18, 86 20, 85 23
+             C 84 25, 82 26, 79 26
+             L 65 30
+             L 63 41
+             L 74 49
+             C 76 51, 76 53, 75 55
+             L 70 61
+             L 63 61
+             L 67 53
+             L 56 47
+             L 45 52
+             L 39 61
+             L 31 61
+             L 38 48
+             C 40 45, 42 43, 45 42
+             L 48 31
+             L 32 34
+             C 29 35, 26 33, 26 30
+             C 26 28, 28 26, 31 26
+             L 50 22 Z"
+        />
+      </svg>
+
+      <span class="home-portfolio-cta">
+        View My Portfolio
+        <span class="home-portfolio-cta-arrow" aria-hidden="true">&rarr;</span>
+      </span>
+    </a>
+  </main>
+
+  <script src="js/waves.js"></script>
 </body>
 </html>

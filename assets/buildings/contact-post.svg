@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 460" width="540" height="460" fill="none">
+  <style>
+    path, rect, polygon, circle, line { stroke-linejoin: round; stroke-linecap: round; }
+  </style>
+  <polygon points="91.9,294.0 351.9,428.0 360.1,412.0 100.1,278.0" fill="#F9F8F4" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+  <polygon points="319.9,278.0 59.9,412.0 68.1,428.0 328.1,294.0" fill="#F9F8F4" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+  <polygon points="90.0,256.0 118.0,256.0 62.0,468.0 32.0,468.0" fill="#F9F8F4" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+  <polygon points="302.0,256.0 330.0,256.0 388.0,468.0 358.0,468.0" fill="#F9F8F4" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+  <rect x="425.0" y="286.0" width="11.0" height="90.0" fill="#F9C80E" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+  <rect x="490.0" y="386.0" width="11.0" height="82.0" fill="#F9C80E" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+  <polygon points="358.0,260.0 382.0,260.0 382.0,293.3 406.0,293.3 406.0,326.7 430.0,326.7 430.0,360.0 454.0,360.0 454.0,393.3 478.0,393.3 478.0,426.7 502.0,426.7 502.0,460.0 502.0,468.0 472.0,468.0 340.0,260.0" fill="#F9C80E" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+  <polygon points="350.7,189.7 490.7,389.7 501.3,382.3 361.3,182.3" fill="#F9C80E" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+  <polygon points="104.0,236.0 316.0,236.0 344.0,86.0 76.0,86.0" fill="#F9F8F4" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+  <polygon points="108.0,168.0 312.0,168.0 324.0,112.0 96.0,112.0" fill="#0047AB" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+  <line x1="174.0" y1="112.0" x2="178.0" y2="168.0" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+  <line x1="246.0" y1="112.0" x2="242.0" y2="168.0" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+  <polygon points="28.0,72.0 392.0,54.0 384.0,88.0 36.0,94.0" fill="#E82E21" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+  <line x1="36.0" y1="94.0" x2="384.0" y2="88.0" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+  <rect x="58.0" y="236.0" width="304.0" height="24.0" fill="#F9C80E" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+  <rect x="66.0" y="182.0" width="12.0" height="54.0" fill="#F9C80E" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+  <rect x="134.0" y="182.0" width="12.0" height="54.0" fill="#F9C80E" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+  <rect x="204.0" y="182.0" width="12.0" height="54.0" fill="#F9C80E" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+  <rect x="274.0" y="182.0" width="12.0" height="54.0" fill="#F9C80E" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+  <rect x="344.0" y="182.0" width="12.0" height="54.0" fill="#F9C80E" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+  <rect x="58.0" y="180.0" width="304.0" height="12.0" fill="#F9C80E" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+  <rect x="58.0" y="208.0" width="304.0" height="11.0" fill="#F9C80E" stroke="#0D1117" stroke-width="2.5" vector-effect="non-scaling-stroke"/>
+</svg>
