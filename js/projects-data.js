@@ -62,7 +62,7 @@ window.PORTFOLIO_PROJECTS = [
     title: 'How Mario Saved Gaming',
     formatLabel: 'YouTube · Essay',
     category: 'Video Essay & Story',
-    year: '2024',
+    year: '2025',
     role: 'Writer, Producer, Editor',
     client: 'Independent',
     thumbnail: 'assets/thumbs/mario_thumbnail.jpg',
@@ -83,7 +83,7 @@ window.PORTFOLIO_PROJECTS = [
     title: 'William Walker',
     formatLabel: 'YouTube · Story',
     category: 'Documentary & Video Essay',
-    year: '2024',
+    year: '2025',
     role: 'Writer, Producer, Editor',
     client: 'Independent',
     thumbnail: 'assets/thumbs/walker_thumbnail.jpg',
@@ -95,7 +95,7 @@ window.PORTFOLIO_PROJECTS = [
       {
         type: 'youtube',
         id: 'vDjiAqryjdE',
-        title: 'William Walker'
+        title: 'The Lawyer Who Conquered Nicaragua'
       }
     ]
   },
@@ -130,7 +130,7 @@ window.PORTFOLIO_PROJECTS = [
     client: 'Izzy Sealey',
     thumbnail: 'assets/thumbs/izzysealey_thumbnail2.jpg',
     summary: [
-      'Produced and edited for creator Izzy Sealey, walking through the Cambridge study system and practical learning habits.',
+      'Produced and edited for creator Izzy Sealey, walking through her Cambridge study system and practical learning habits.',
       'Pairs structured visual storytelling with clean typography and engaging editorial flow.'
     ],
     media: [

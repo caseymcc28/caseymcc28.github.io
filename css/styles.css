@@ -68,6 +68,24 @@ body {
   animation: pageFadeIn 0.45s var(--ease-snappy) forwards;
 }
 
+/* Per-page overscroll / rubber-band bounce colors matching each page's bottom edge */
+html.page-home,
+html.page-home body {
+  background-color: var(--cyan);
+}
+
+html.page-work,
+html.page-work body {
+  background-color: var(--sky);
+}
+
+html.page-about,
+html.page-about body,
+html.page-contact,
+html.page-contact body {
+  background-color: var(--stucco);
+}
+
 @keyframes pageFadeIn {
   from {
     opacity: 0;
@@ -225,6 +243,8 @@ svg {
    Wave Canvas Layer
    ========================================================================== */
 .wave-canvas {
+  position: absolute;
+  inset: 0;
   display: block;
   width: 100%;
   height: 100%;
@@ -297,11 +317,11 @@ svg {
 }
 
 .home-top-grid {
-  flex: 1;
+  flex: 1 0 auto;
   display: grid;
   grid-template-columns: 1fr 1fr;
   border-bottom: var(--border);
-  min-height: 0;
+  overflow: hidden;
 }
 
 .home-hero-panel {
@@ -375,6 +395,7 @@ svg {
 /* Home Bottom Portfolio Strip — Clean Cobalt Sky + Single Turquoise Swell */
 .home-portfolio-bar {
   position: relative;
+  flex-shrink: 0;
   display: flex;
   align-items: center;
   justify-content: flex-end;
@@ -509,12 +530,13 @@ svg {
 .work-stage {
   position: relative;
   z-index: 2;
+  flex: 1;
+  min-height: 0;
   display: grid;
   grid-template-columns: 68px minmax(0, 1fr) 68px;
   align-items: center;
   width: 100%;
-  height: 100%;
-  padding: clamp(0.85rem, 2vh, 1.5rem) clamp(0.5rem, 1.5vw, 1.25rem) clamp(3.35rem, 5.2vh, 4rem);
+  padding: clamp(0.85rem, 2vh, 1.5rem) clamp(0.5rem, 1.5vw, 1.25rem) 0.5rem;
   gap: clamp(0.5rem, 1.2vw, 1.25rem);
 }
 
@@ -564,7 +586,7 @@ svg {
   width: 100%;
   min-width: 0;
   height: 100%;
-  min-height: 440px;
+  min-height: 340px;
   max-height: 820px;
 }
 
@@ -747,11 +769,11 @@ svg {
 
 /* Bottom Keyboard Hint Bar on Work Page */
 .work-hint-bar {
-  position: absolute;
-  bottom: 1.05rem;
-  left: 50%;
-  transform: translateX(-50%);
+  position: relative;
   z-index: 5;
+  align-self: center;
+  flex-shrink: 0;
+  margin: 0.85rem auto 1.15rem;
   display: inline-flex;
   align-items: center;
   gap: 0.75rem;
@@ -839,6 +861,7 @@ svg {
   display: flex;
   align-items: center;
   gap: 0.75rem;
+  flex: 1;
   min-width: 0;
 }
 
@@ -851,6 +874,8 @@ svg {
   background-color: var(--yellow);
   color: var(--ink);
   border: 2px solid var(--ink);
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .modal-title {
@@ -1075,6 +1100,7 @@ svg {
   font-weight: 700;
   letter-spacing: 0.12em;
   text-transform: uppercase;
+  white-space: nowrap;
   padding: 0.4rem 0.75rem;
   border: 2px solid transparent;
   transition: background-color 0.2s, color 0.2s, border-color 0.2s, box-shadow 0.2s;
@@ -1333,6 +1359,11 @@ svg {
     min-height: 240px;
   }
 
+  html.page-contact,
+  html.page-contact body {
+    background-color: var(--sky);
+  }
+
   .modal-body {
     grid-template-columns: 1fr;
   }
@@ -1373,42 +1404,65 @@ svg {
   }
 
   .work-main {
-    height: auto;
-    min-height: calc(100dvh - 108px);
+    height: calc(100dvh - 106px);
+    min-height: 500px;
   }
 
   .work-stage {
-    grid-template-columns: 44px minmax(0, 1fr) 44px;
-    padding: 1.25rem 0.5rem 3.5rem;
-    gap: 0.5rem;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto minmax(0, 1fr) auto;
+    align-items: stretch;
+    padding: 0.65rem 0.75rem 0.35rem;
+    gap: 0.55rem;
+  }
+
+  .work-hint-bar {
+    margin: 0.7rem auto 1rem;
   }
 
   .carousel-arrow {
-    width: 42px;
-    height: 42px;
+    width: 58px;
+    height: 32px;
+  }
+
+  .carousel-arrow svg {
+    width: 20px;
+    height: 20px;
+    transform: rotate(90deg);
   }
 
   .carousel-track {
-    height: min(64dvh, 480px);
-    min-height: 320px;
-    gap: 0;
+    flex-direction: column;
+    height: 100%;
+    min-height: 0;
+    max-height: none;
+    gap: 8px;
+    touch-action: none;
   }
 
-  .project-card:not([data-distance="0"]) {
-    display: none;
-  }
-
-  .project-card[data-distance="0"] {
-    flex: 1 1 100%;
+  .project-card {
+    display: flex;
     width: 100%;
+    height: 0;
+    min-height: 0;
+    flex: var(--card-weight, 1) 1 0px;
+  }
+
+  .project-card:not([data-distance="0"]):hover {
+    transform: none;
+  }
+
+  .project-thumb-wrap {
+    flex: 1;
+    aspect-ratio: auto;
   }
 
   .project-footer {
-    padding: 0.75rem 1rem;
+    padding: 0.65rem 0.95rem;
   }
 
   .project-label {
-    font-size: 1.1rem;
+    font-size: 1.05rem;
   }
 
   .work-hint-desktop {
@@ -1417,6 +1471,64 @@ svg {
 
   .work-hint-mobile {
     display: inline;
+  }
+
+  /* Mobile Project Detail Modal Refinements */
+  .modal-header {
+    padding: 0.75rem 0.9rem;
+    gap: 0.6rem;
+  }
+
+  .modal-title-group {
+    gap: 0.5rem;
+  }
+
+  .modal-number {
+    font-size: 0.72rem;
+    letter-spacing: 0.1em;
+    padding: 0.2rem 0.45rem;
+  }
+
+  .modal-number-total {
+    display: none;
+  }
+
+  .modal-title {
+    font-size: 1.05rem;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    min-width: 0;
+  }
+
+  .modal-header-star {
+    width: 18px;
+    height: 18px;
+  }
+
+  .modal-close-btn {
+    padding: 0.35rem 0.65rem;
+    font-size: 0.68rem;
+  }
+
+  .modal-media-col,
+  .modal-info-col {
+    padding: 1rem;
+  }
+
+  .modal-footer {
+    padding: 0.7rem 0.9rem;
+    gap: 0.5rem;
+  }
+
+  .modal-nav-btn {
+    font-size: 0.72rem;
+    padding: 0.35rem 0.55rem;
+    gap: 0.35rem;
+  }
+
+  .modal-nav-word {
+    display: none;
   }
 }
 

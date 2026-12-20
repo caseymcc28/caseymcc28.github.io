@@ -23,11 +23,11 @@
   const modalNumberEl = document.getElementById('modal-number');
   const modalTitleEl = document.getElementById('modal-title');
   const modalMediaEl = document.getElementById('modal-media');
-  const modalMetaEl = document.getElementById('modal-meta');
   const modalDescEl = document.getElementById('modal-description');
   const modalPrevBtn = document.getElementById('modal-prev-project');
   const modalNextBtn = document.getElementById('modal-next-project');
 
+  const mobileQuery = window.matchMedia('(max-width: 768px)');
   let activeIndex = 0;
   let isModalOpen = false;
   let touchStartX = 0;
@@ -66,7 +66,6 @@
               <path d="M12 1.5L15.1 8.4L22.5 9.2L16.9 14.1L18.5 21.5L12 17.7L5.5 21.5L7.1 14.1L1.5 9.2L8.9 8.4Z" />
             </svg>
           </h2>
-          <span class="project-format-tag">${escapeHtml(project.formatLabel)}</span>
         </div>
       `;
 
@@ -118,7 +117,11 @@
       }
     }
 
-    const activeShare = total > 1 ? 54 : 100;
+    let activeShare = total > 1 ? 54 : 100;
+    if (total > 1 && mobileQuery.matches && trackEl.clientWidth > 0 && trackEl.clientHeight > 0) {
+      const targetActiveHeight = (trackEl.clientWidth * 9) / 16 + 46;
+      activeShare = Math.min(62, Math.max(44, (targetActiveHeight / trackEl.clientHeight) * 100));
+    }
     const inactiveShare = 100 - activeShare;
 
     cardEls.forEach((card, idx) => {
@@ -252,28 +255,9 @@
     const project = projects[index];
     if (!project) return;
 
-    modalNumberEl.textContent = `${project.number} / ${String(projects.length).padStart(3, '0')}`;
+    const totalStr = String(projects.length).padStart(3, '0');
+    modalNumberEl.innerHTML = `<span class="modal-number-current">${escapeHtml(project.number)}</span><span class="modal-number-total"> / ${escapeHtml(totalStr)}</span>`;
     modalTitleEl.textContent = project.title;
-
-    // Metadata
-    modalMetaEl.innerHTML = `
-      <div>
-        <span class="modal-meta-label">Discipline</span>
-        <span class="modal-meta-value">${escapeHtml(project.category)}</span>
-      </div>
-      <div>
-        <span class="modal-meta-label">Year</span>
-        <span class="modal-meta-value">${escapeHtml(project.year)}</span>
-      </div>
-      <div>
-        <span class="modal-meta-label">Role</span>
-        <span class="modal-meta-value">${escapeHtml(project.role)}</span>
-      </div>
-      <div>
-        <span class="modal-meta-label">Client</span>
-        <span class="modal-meta-value">${escapeHtml(project.client)}</span>
-      </div>
-    `;
 
     // Body Text
     modalDescEl.innerHTML = '<h3 class="modal-section-heading">Project Overview</h3>';
@@ -336,10 +320,10 @@
     }
 
     const key = event.key;
-    if (key === 'ArrowRight' || key === 'd' || key === 'D') {
+    if (key === 'ArrowRight' || key === 'd' || key === 'D' || (mobileQuery.matches && (key === 'ArrowDown' || key === 's' || key === 'S'))) {
       event.preventDefault();
       stepNext();
-    } else if (key === 'ArrowLeft' || key === 'a' || key === 'A') {
+    } else if (key === 'ArrowLeft' || key === 'a' || key === 'A' || (mobileQuery.matches && (key === 'ArrowUp' || key === 'w' || key === 'W'))) {
       event.preventDefault();
       stepPrev();
     } else if (key === 'Enter' && document.activeElement === document.body) {
@@ -366,8 +350,17 @@
       const dx = event.changedTouches[0].clientX - touchStartX;
       const dy = event.changedTouches[0].clientY - touchStartY;
 
-      // Trigger swipe only if horizontal drag dominates and exceeds 42px
-      if (Math.abs(dx) > 42 && Math.abs(dx) > Math.abs(dy) * 1.2) {
+      if (mobileQuery.matches) {
+        // Mobile vertical accordion: swipe up for next, swipe down for previous
+        if (Math.abs(dy) > 36 && Math.abs(dy) > Math.abs(dx) * 1.2) {
+          if (dy < 0) {
+            stepNext();
+          } else {
+            stepPrev();
+          }
+        }
+      } else if (Math.abs(dx) > 42 && Math.abs(dx) > Math.abs(dy) * 1.2) {
+        // Desktop horizontal accordion: swipe left for next, right for previous
         if (dx < 0) {
           stepNext();
         } else {
@@ -410,6 +403,11 @@
 
   function escapeAttr(str) {
     return escapeHtml(str).replace(/'/g, '&#39;');
+  }
+
+  window.addEventListener('resize', updateCarousel);
+  if (mobileQuery.addEventListener) {
+    mobileQuery.addEventListener('change', updateCarousel);
   }
 
   buildCards();
